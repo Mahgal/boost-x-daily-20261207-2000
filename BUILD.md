@@ -26,4 +26,5 @@ Each post's topic sentence is written from its pool post's own facts. No photo, 
 ## Kit check and bundle
 
 - Bare check (no transcripts yet) run from the kit dir after the final push; only transcripts_present is expected open before bundling.
-- Bundle after this run's transcripts are complete, then re-run kit check with --transcripts and submit once (limits: 20/day, 40 total; last accepted counts) before 2026-12-08T20:00:00Z.
+- Bundle dry-run (2026-12-08 ~04:07Z): discovered 2 sessions — this build session 06e856c8 (52 turns, 203 lines kept) and the parent cron-run session 250038b9 (43 turns, 153 lines); parent-session chain and prompt accepted; redactions applied (15 emails, 128 home paths, 79 usernames, 2 credentials, 15 personal details). Blocked on usage rows: 0 usage rows attached — muse.db holds no rows for this session yet (written only when the run ends). Per the kit's own guidance, the top-level agent runs the SELECT after this run completes, then bundles with --muse-usage and submits.
+- Submit once (limits: 20/day, 40 total; last accepted counts) before 2026-12-08T20:00:00Z, after the repo is public and the commit pushed.
